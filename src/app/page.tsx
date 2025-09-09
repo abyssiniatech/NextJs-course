@@ -1,7 +1,7 @@
 const page = ()=>{
   return(
       <div>
-            Home page 
+            <p>Home page!</p>
       </div>
   )
 }
